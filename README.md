@@ -1,28 +1,44 @@
 # Oi, eu sou o João Victor 👋
 
-Desenvolvedor Back-end Júnior em Belo Horizonte (MG), com foco em **Java (Spring Boot)** e **C# (.NET)**. Gosto de começar pelo problema e pela regra de negócio antes de escolher a ferramenta.
+Profissional de Tecnologia em **Belo Horizonte (MG)** atuando na interseção entre **Desenvolvimento Back-end (Java / Spring Boot e C# / .NET)**, **Banco de Dados (Oracle / SQL)** e **Sustentação de Sistemas / Suporte N2**.
 
-Antes de migrar para o desenvolvimento, atuei por mais de 1 ano administrando cerca de **120 ambientes Oracle em produção** para ~38 clientes (e automatizando monitoramento em Shell sobre Oracle Linux em 90+ servidores), além de suporte técnico N1/N2 com análise de integrações e logs. Essa vivência me acostumou a pensar em dados, observabilidade e no impacto real do código em produção.
+Gosto de começar pelo problema e pela regra de negócio antes de escolher a ferramenta. Antes de focar no desenvolvimento de APIs, atuei diretamente em ambientes corporativos de produção:
+
+- **Banco de Dados & Infraestrutura Linux (Startup Dados e Sistemas):** monitoramento e *capacity planning* de ~120 ambientes **Oracle (11g, 12c e 19c — CDB/PDB, RAC, ODA e Exadata)** de ~38 clientes (bases de até **6,5 TB**), diagnóstico de performance e locks (`gv$session`, `SQL_ID`, *wait events*), **SQL analítico** (CTEs, `ROW_NUMBER`, `LAG`), **Oracle ASM/ACFS**, gestão de volumes **LVM no Oracle Linux**, **SQL Server (SSMS)** e implantação de monitoramento em **90+ ambientes** com **Shell Script, Python, `crontab` e FDW**.
+- **Suporte Técnico N2, Redes & Integrações (BOT Internet / BP Tech):** diagnóstico de causa raiz em redes (**PPPoE, DNS, DHCP, TCP/IP, VPN, VLAN, OLTCloud** e fundamentos de **BGP**), troubleshooting de integrações entre sistemas (**Wifeed–Hubsoft**) via logs e SQL, gestão de chamados (**Movidesk, TomTicket, Agilize**) e interface entre negócio e time de desenvolvimento com **ClickUp** e **Scrum**.
+
+---
 
 ## Foco atual
 
-- 🔨 Evoluindo APIs back-end em **Java 21 / Spring Boot** (regras de negócio, validação, tratamento global de erros e testes com JUnit/Mockito)
-- 🧱 Aprofundando em **C# / .NET** (arquitetura em camadas, EF Core, autenticação JWT, Docker e testes)
-- 🐘 Migrando projetos de estudo para **PostgreSQL + Docker Compose** e pipelines de CI
+- 🔨 Evoluindo APIs back-end em **Java 21 / Spring Boot** com foco em persistência real (**PostgreSQL + Docker Compose + Flyway**), testes de integração (`MockMvc`) e **CI com GitHub Actions**
+- 🧱 Estruturando o MVP do **Montta** (sistema de gestão de estoque por período com controle transacional e RBAC via JWT)
+- 🛠️ Aberto a oportunidades como **Analista de Suporte N2 Pleno / Sustentação de Sistemas / Support Engineer / Infraestrutura Linux** e **Desenvolvedor Back-end Júnior / SRE Júnior** (BH presencial/híbrido ou 100% remoto)
+
+---
 
 ## Projetos em destaque
 
-- **[Agendador de Horários](https://github.com/maspoxajoao/agendador-horarios)** — API REST em **Java 21 e Spring Boot** para agendamentos, com regra de conflito por profissional, DTOs, tratamento global de erros (`400`, `404`, `409`) e testes unitários com JUnit e Mockito.
-- **[ProductClientHub](https://github.com/maspoxajoao/ProductClientHub)** — API em **C# / .NET** estruturada em camadas (`API`, `Communication`, `Exceptions`) para gestão de clientes e produtos.
-- **[Gestor de Produtos](https://github.com/maspoxajoao/gestor-de-produtos-springboot)** — CRUD completo em **Java / Spring Boot / JPA / SQLite** com consultas derivadas no Spring Data e clientes de teste.
-- **[Auth Demo](https://github.com/maspoxajoao/auth-demo)** — Autenticação por e-mail e **Google OAuth2** com **React, TypeScript e Supabase**, proteção de rotas e deploy na Vercel, documentando 6 problemas reais resolvidos em produção.
+| Projeto | Stack | O que resolve na prática |
+|---|---|---|
+| **[Agendador de Horários](https://github.com/maspoxajoao/agendador-horarios)** | `Java 21` `Spring Boot` `JPA` `JUnit 5` `Mockito` `AssertJ` | API REST de agendamentos com regra de conflito por profissional (limites exclusivos de 30/60 min), DTOs em Java `record`, Bean Validation (`@AssertTrue`), tratamento global (`400`/`404`/`409`) e **9 testes unitários** de casos de borda. |
+| **[ProductClientHub](https://github.com/maspoxajoao/ProductClientHub)** | `C#` `.NET 8` `EF Core 9` `FluentValidation` `Swagger` | API REST estruturada em 3 projetos (`.API`, `.Communication`, `.Exceptions`) usando padrão **UseCases**, relacionamento 1:N (`Include`), validações declarativas e `ExceptionFilter` global polimórfico. |
+| **[Auth Demo](https://github.com/maspoxajoao/auth-demo)** | `React 19` `TypeScript` `SCSS` `Supabase` `Vercel` | Fluxo completo de login por e-mail e **Google OAuth2**, rota `/dashboard` protegida com listener de sessão (`onAuthStateChange`), rewrite SPA em produção e README detalhando os 6 problemas reais resolvidos no deploy. |
+| **[Analytics Commerce Lab](https://github.com/maspoxajoao/analytics-commerce-lab)** | `HTML5` `CSS3 Grid` `Vanilla JS` `GTM / GA4` | E-commerce multipágina sem framework com CSS3 responsivo (`clamp()`, Grid, tokens `:root`), camada de estado modular (IIFE + `CustomEvent` + `localStorage`) e plano de mensuração analítica. |
 
-## Stack principal
+---
 
-`Java` · `Spring Boot` · `C#` · `.NET` · `JPA / Hibernate` · `SQL (Oracle / PostgreSQL)` · `JUnit / Mockito` · `Docker` · `Linux / Shell` · `React` · `TypeScript` · `Git`
+## Stack & Ferramentas
+
+- **Back-end:** `Java 21` · `Spring Boot` · `JPA / Hibernate` · `JUnit 5 / Mockito` · `C# / .NET 8` · `EF Core` · `APIs REST` · `Python`
+- **Banco de Dados & Infra:** `Oracle Database (11g–19c / RAC / ASM)` · `SQL / PL/SQL` · `PostgreSQL` · `SQL Server` · `Oracle Linux` · `LVM` · `Shell Script` · `Docker` · `Git`
+- **Front-end (apoio Full Stack):** `React` · `TypeScript` · `JavaScript (ES6+)` · `SCSS / CSS3 (Grid & Flexbox)` · `Vite`
+- **Operação, Redes & Suporte N2:** `Movidesk` · `TomTicket` · `ClickUp` · `Grafana (monitoramento)` · `TCP/IP · DNS · DHCP · PPPoE · VPN · VLAN · BGP` · `Scrum / Kanban`
+
+---
 
 ## Contato
 
-Aberto a oportunidades júnior em **Desenvolvimento Back-end** ou **Sustentação / Sistemas** (BH presencial/híbrido ou 100% remoto).
-
-[LinkedIn](https://www.linkedin.com/in/joaovictorbragasoares/) · j0407victor@gmail.com
+- **LinkedIn:** [linkedin.com/in/joaovictorbragasoares](https://www.linkedin.com/in/joaovictorbragasoares/)
+- **E-mail:** j0407victor@gmail.com
+- **Localização:** Belo Horizonte, MG (Presencial / Híbrido em BH ou 100% Remoto)
